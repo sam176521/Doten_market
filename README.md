@@ -2,7 +2,7 @@
 
 Plateforme de comparaison des prix des produits et boutiques.
 
-##Fonctionnalités
+## Fonctionnalités
 
 - Comparaison des produits
 - Analyse des avis clients
